@@ -11,17 +11,10 @@
             "id": "713a0f961b3014cd",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "README.md.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "README.md"
+              "title": "New tab"
             }
           }
         ]
@@ -190,6 +183,7 @@
   },
   "active": "713a0f961b3014cd",
   "lastOpenFiles": [
-    "README.md.md"
+    "README.md.md",
+    "README.md"
   ]
 }

@@ -8,16 +8,36 @@
         "type": "tabs",
         "children": [
           {
-            "id": "713a0f961b3014cd",
+            "id": "977b6383eaabd288",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "excalidraw",
+              "state": {
+                "file": "Drawing 2027-01-01 11.29.35.excalidraw.md"
+              },
+              "icon": "excalidraw-icon",
+              "title": "Drawing 2027-01-01 11.29.35.excalidraw"
+            }
+          },
+          {
+            "id": "e187a7f4aa650bbe",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Tools/Git/00 - Fundamentals.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "00 - Fundamentals"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -95,6 +115,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Tools/Git/00 - Fundamentals.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -113,6 +134,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Tools/Git/00 - Fundamentals.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -155,6 +177,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Tools/Git/00 - Fundamentals.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -162,13 +185,23 @@
               "icon": "lucide-list",
               "title": "Outline"
             }
+          },
+          {
+            "id": "2b28cd9606d41dc1",
+            "type": "leaf",
+            "state": {
+              "type": "excalidraw-sidepanel",
+              "state": {},
+              "icon": "excalidraw-icon",
+              "title": "Excalidraw Sidepanel"
+            }
           }
-        ]
+        ],
+        "currentTab": 4
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -178,12 +211,49 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "713a0f961b3014cd",
+  "active": "1d241549cbfc58d6",
   "lastOpenFiles": [
-    "README.md.md",
-    "README.md"
+    "Pasted image 20270101221150.png",
+    "Drawing 2027-01-01 11.29.35.excalidraw.md",
+    "Tools/Git/00 - Fundamentals.md",
+    "Pasted image 20270101221126.png",
+    "Pasted image 20270101221108.png",
+    "Tools/Git/03 - State & History Management/14 - Tags & Versioning.md",
+    "Tools/Git/03 - State & History Management/13 - Reflog & Recovery.md",
+    "Tools/Git/03 - State & History Management/12 - Stashing.md",
+    "Tools/Git/03 - State & History Management/11 - Undoing Changes.md",
+    "Tools/Git/03 - State & History Management",
+    "Tools/Git/S.md",
+    "Tools/Git/02 - Branching & INtegration/10 - Cherry-picking.md",
+    "Tools/Git/02 - Branching & INtegration/09 - Rebasing.md",
+    "Tools/Git/02 - Branching & INtegration/08 - Conflict Resolution.md",
+    "Tools/Git/02 - Branching & INtegration/07 - Merging.md",
+    "Tools/Git/02 - Branching & INtegration/06 - Branches.md",
+    "Tools/Git/01 - Foundations/05 - History & Inspection.md",
+    "Tools/Git/02 - Branching & INtegration",
+    "Tools/Git/01 - Foundations/04 - References & HEAD.md",
+    "Tools/Git/01 - Foundations/03 - Commits.md",
+    "Tools/Git/01 - Foundations/02 - Working Directory & Staging Area.md",
+    "Tools/Git/01 - Foundations/01 - Git Architecture & Internals.md",
+    "README.md",
+    "Tools/Git/01 - Foundations",
+    "Tools/Git",
+    "Tools/Git/00 - Fundamentals.md",
+    "Tools/Git/06 - Stashing.md",
+    "Tools/Git/05 - Rebasing.md",
+    "Tools/Git/04 - Remote Repositories.md",
+    "Tools/Git/03 - Merging.md",
+    "Tools/Git/02 - Branches.md",
+    "Tools/Git/01 - Commits.md",
+    "Tools/GitHub",
+    "Tools/Git",
+    "Tools",
+    "Programming/Paradigms",
+    "Programming/General Concepts",
+    "Programming"
   ]
 }
